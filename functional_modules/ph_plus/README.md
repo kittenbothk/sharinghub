@@ -4,6 +4,10 @@
 
 Kittenbot HK全新設計的pH值感應器，市場上唯一自帶校正芯片的pH值感應器，不用每次使用前都進行校正，做到真正即插即用，大大減低pH值感應器的使用難度。
 
+## pH Plus 3大優點
+
+<figure><img src="../../.gitbook/assets/pH值傳感器比較.jpg.jpeg" alt=""><figcaption></figcaption></figure>
+
 ## 產品特色
 
 * 不需校正，即插即用
