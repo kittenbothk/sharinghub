@@ -12,7 +12,7 @@
 
 ## 3. 下載google drive所有檔案然後解壓縮到Future移動硬碟上
 
-### [下載範例程式](https://drive.google.com/file/d/1K5IR-rEZSEYW1Umm5XnGkEkYnqk-U2V5/view?usp=sharing)
+### <a href="https://drive.google.com/file/d/1a5vtipM4CheA8grBgEdnhArWrRK6jz28/view?usp=sharing" target="_blank">下載範例程式</a>
 
 <figure><img src="../../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
 
