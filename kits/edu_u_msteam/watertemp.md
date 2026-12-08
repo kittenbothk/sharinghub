@@ -8,7 +8,9 @@
 
 ## 搭建說明書
 
-{% file src="../../.gitbook/assets/watertemp.pdf" %}
+{% embed url="https://canva.link/91i151qboq78glh" %}
+
+{% file src="../../.gitbook/assets/watertemp (1).pdf" %}
 
 ## 開啟程式
 

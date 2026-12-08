@@ -8,7 +8,9 @@
 
 ## 搭建說明書
 
-{% file src="../../.gitbook/assets/speedometer.pdf" %}
+{% embed url="https://canva.link/8v7eio9crtdvdel" %}
+
+{% file src="../../.gitbook/assets/speedometer (1).pdf" %}
 
 ## 開啟程式
 
@@ -28,6 +30,3 @@
 
 <figure><img src="../../.gitbook/assets/image (210).png" alt=""><figcaption></figcaption></figure>
 
-## 參考程式
-
-{% file src="../../.gitbook/assets/速度計.sb3" %}
