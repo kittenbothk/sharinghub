@@ -8,7 +8,9 @@
 
 ## 搭建說明書
 
-{% file src="../../.gitbook/assets/anemometer_lite.pdf" %}
+{% embed url="https://canva.link/1matrg5qlkbs66f" %}
+
+{% file src="../../.gitbook/assets/anemometer_lite (1).pdf" %}
 
 ## 開啟程式
 
