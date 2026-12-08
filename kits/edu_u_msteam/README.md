@@ -66,6 +66,6 @@
 [conductivity.md](conductivity.md)
 {% endcontent-ref %}
 
-{% content-ref url="stemkit_recovery.md" %}
-[stemkit\_recovery.md](stemkit_recovery.md)
+{% content-ref url="recovery.md" %}
+[recovery.md](recovery.md)
 {% endcontent-ref %}
