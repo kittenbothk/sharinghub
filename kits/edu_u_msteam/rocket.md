@@ -8,6 +8,14 @@
 
 ## 搭建說明書
 
+### 基礎版
+
+{% embed url="https://canva.link/jppzln588enognc" %}
+
+[網上說明書](https://canva.link/jppzln588enognc)
+
+### 角度控制版
+
 {% embed url="https://canva.link/4e2ykqi1qbpcq4g" %}
 
 [網上說明書](https://canva.link/4e2ykqi1qbpcq4g)
