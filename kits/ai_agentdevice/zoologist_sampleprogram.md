@@ -48,8 +48,8 @@
 
 #### 4. 打開未來板Lite的胖虎編程平台
 
-{% content-ref url="../../mcu/liteai/bunfu.md" %}
-[bunfu.md](../../mcu/liteai/bunfu.md)
+{% content-ref url="../../programmingplatforms/kzoneandbunfu/bunfu/" %}
+[bunfu](../../programmingplatforms/kzoneandbunfu/bunfu/)
 {% endcontent-ref %}
 
 #### 5. 在文件清單中打開expert.agt

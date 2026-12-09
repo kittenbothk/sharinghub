@@ -4,8 +4,8 @@
 
 ## 打開胖虎平台
 
-{% content-ref url="../bunfu.md" %}
-[bunfu.md](../bunfu.md)
+{% content-ref url="../../../programmingplatforms/kzoneandbunfu/bunfu/" %}
+[bunfu](../../../programmingplatforms/kzoneandbunfu/bunfu/)
 {% endcontent-ref %}
 
 ## 胖虎平台快速入門
