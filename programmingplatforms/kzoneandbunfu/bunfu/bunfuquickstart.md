@@ -39,5 +39,3 @@ TTS的語音模型可以在TTS語音配置裏設定，粵語提供了3個模型�
 <div><figure><img src="../../../.gitbook/assets/image (179).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (180).png" alt=""><figcaption></figcaption></figure></div>
 
 <figure><img src="../../../.gitbook/assets/image (177).png" alt=""><figcaption></figcaption></figure>
-
-aa
