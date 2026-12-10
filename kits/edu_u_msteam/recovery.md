@@ -1,4 +1,4 @@
-# 未來板Lite AI 程式復原教學
+# STEM Kit程式復原教學
 
 假如你的未來板Lite需要復原科學測量套件的預載程式，請參考以下教學將未來板恢復至出廠狀態。
 
@@ -12,7 +12,7 @@
 
 ## 3. 下載google drive所有檔案然後解壓縮到Future移動硬碟上
 
-### <a href="https://drive.google.com/file/d/1a5vtipM4CheA8grBgEdnhArWrRK6jz28/view?usp=sharing" target="_blank">下載範例程式</a>
+### <a href="https://drive.google.com/file/d/1DwWOIaR0zxTahzAx1Y6QmL__IVPqvjqI/view?usp=sharing" target="_blank">下載範例程式</a>
 
 <figure><img src="../../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
 
