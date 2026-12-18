@@ -841,7 +841,7 @@
     * [KZone](programmingplatforms/kzoneandbunfu/kzone/README.md)
       * [KZone平台API Key建立](programmingplatforms/kzoneandbunfu/kzone/apikeysetup.md)
       * [Token分配方法](programmingplatforms/kzoneandbunfu/kzone/tokendistribute.md)
-      * [Agent智能體](programmingplatforms/kzoneandbunfu/kzone/agentllm.md)
+      * [Agent智能體設定教學](programmingplatforms/kzoneandbunfu/kzone/agentllm.md)
     * [AI編程平台 胖虎](programmingplatforms/kzoneandbunfu/bunfu/README.md)
       * [啟動胖虎AI編程平台](programmingplatforms/kzoneandbunfu/bunfu/bunfusetup.md)
       * [胖虎編程平台快速入門](programmingplatforms/kzoneandbunfu/bunfu/bunfuquickstart.md)
