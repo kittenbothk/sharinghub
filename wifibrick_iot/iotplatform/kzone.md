@@ -54,7 +54,7 @@ Kittenbot現正推出自家免費的IoT平台Kzone。
 
 打開可視化面板然後新建項目。
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 左邊的組件庫有不同的模塊可以使用，可以將想要的模塊拖曳並添加到面板。
 

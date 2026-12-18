@@ -46,7 +46,7 @@ Sugar插件：https://github.com/KittenBot/pxt-sugar
 
 ### 舵機馬達編程積木
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 ### Sugar 舵機馬達ID設定
 
